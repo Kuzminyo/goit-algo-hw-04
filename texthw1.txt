@@ -1,0 +1,3 @@
+Alex = 'Alex Korp', 3000
+Nikita = 'Nikita Borisenko', 2000
+Sitarama = 'Sitarama Raju', 1000 
